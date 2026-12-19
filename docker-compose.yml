@@ -1,0 +1,77 @@
+name: parking
+
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: parking-db
+    restart: "no"
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      TZ: America/Argentina/Buenos_Aires
+    ports:
+      - "127.0.0.1:${DB_PORT}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - parking-net
+
+  backend:
+    image: maven:3.9-eclipse-temurin-21
+    container_name: parking-backend
+    restart: "no"
+    working_dir: /app
+    command: mvn spring-boot:run
+    profiles: ["app"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/${POSTGRES_DB}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD}
+      ADMIN_USERNAME: ${ADMIN_USERNAME}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      PARKING_CAPACITY: ${PARKING_CAPACITY:-50}
+      SPRING_PROFILES_ACTIVE: dev
+      TZ: America/Argentina/Buenos_Aires
+    ports:
+      - "127.0.0.1:${BACKEND_PORT}:8080"
+    volumes:
+      - ./backend:/app
+      - m2cache:/root/.m2
+    networks:
+      - parking-net
+
+  frontend:
+    image: node:22-alpine
+    container_name: parking-frontend
+    restart: "no"
+    working_dir: /app
+    command: sh -c "npm install && npx ng serve --host 0.0.0.0 --poll 2000 --proxy-config proxy.conf.json"
+    profiles: ["app"]
+    environment:
+      TZ: America/Argentina/Buenos_Aires
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT}:4200"
+    volumes:
+      - ./frontend:/app
+      - node_modules:/app/node_modules
+    networks:
+      - parking-net
+
+volumes:
+  pgdata:
+  m2cache:
+  node_modules:
+
+networks:
+  parking-net:
+    driver: bridge

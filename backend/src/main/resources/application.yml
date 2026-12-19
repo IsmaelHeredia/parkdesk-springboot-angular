@@ -1,0 +1,56 @@
+spring:
+  application:
+    name: parking-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/parking
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+  jackson:
+    time-zone: America/Argentina/Buenos_Aires
+  servlet:
+    multipart:
+      max-file-size: 600KB
+      max-request-size: 700KB
+
+app:
+  business-zone: America/Argentina/Buenos_Aires
+  parking:
+    capacity: ${PARKING_CAPACITY:50}
+  security:
+    jwt:
+      secret: ${JWT_SECRET}
+      expiration-minutes: 480
+    bcrypt-strength: 12
+  admin:
+    username: ${ADMIN_USERNAME:admin}
+    password: ${ADMIN_PASSWORD:}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true

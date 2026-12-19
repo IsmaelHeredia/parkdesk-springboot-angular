@@ -1,0 +1,21 @@
+.env
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# backend
+backend/target/
+.mvn/wrapper/maven-wrapper.jar
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# e2e
+e2e/node_modules/
+e2e/test-results/
+e2e/playwright-report/
+frontend/coverage/

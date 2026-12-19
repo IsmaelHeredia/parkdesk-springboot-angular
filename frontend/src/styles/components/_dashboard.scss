@@ -1,0 +1,124 @@
+.dash-sub { margin: 4px 0 0; }
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.segmented {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+
+  button {
+    height: 32px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--text-muted);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition), color var(--transition);
+
+    &:hover { color: var(--text-strong); }
+    &.active { background: var(--primary); color: var(--on-primary); }
+  }
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px;
+}
+
+.kpi-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.kpi-value {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text-strong);
+
+  small { font-size: 16px; font-weight: 500; }
+}
+
+.kpi-sub { font-size: 13px; color: var(--text-muted); }
+
+.progress {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--surface-3);
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 300ms ease;
+
+  &.success { background: var(--success); }
+  &.warning { background: var(--warning); }
+  &.danger { background: var(--danger); }
+}
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+
+  .span-2 { grid-column: span 2; }
+}
+
+.chart-card {
+  h2 { margin-bottom: 2px; }
+  .chart-sub { margin-bottom: 16px; font-size: 13px; }
+  .empty-state { padding: 64px 16px; }
+}
+
+.chart-box {
+  position: relative;
+  height: 280px;
+}
+
+.type-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+
+    &:last-child { border-bottom: 0; }
+  }
+}
+
+@media (max-width: 1000px) {
+  .dash-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    .span-2 { grid-column: auto; }
+  }
+}

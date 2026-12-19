@@ -1,0 +1,85 @@
+.print-area { display: none; }
+
+@media print {
+  @page { margin: 10mm; }
+
+  html,
+  body {
+    min-height: 0;
+    background: #fff !important;
+  }
+
+  .app-screen { display: none !important; }
+  .print-area { display: block; }
+
+  .ticket {
+    width: 80mm;
+    margin: 0 auto;
+    padding: 4mm;
+    background: #fff;
+    color: #000;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    break-inside: avoid;
+  }
+
+  .t-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #000;
+    text-align: center;
+  }
+
+  .t-name { font-size: 15px; }
+
+  .t-title {
+    margin: 10px 0 2px;
+    color: #000;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  .t-number { margin: 0 0 8px; text-align: center; }
+
+  .t-plate {
+    margin: 8px 0;
+    padding: 6px 0;
+    border: 2px solid #000;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-align: center;
+  }
+
+  .t-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 2px 0;
+  }
+
+  .t-total {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0 0;
+    padding-top: 8px;
+    border-top: 1px dashed #000;
+    font-size: 16px;
+  }
+
+  .t-foot {
+    margin: 12px 0 0;
+    padding-top: 8px;
+    border-top: 1px dashed #000;
+    font-size: 11px;
+    text-align: center;
+  }
+}
