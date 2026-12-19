@@ -14,9 +14,23 @@ Se instala con Docker, por lo que no necesitas instalar Java, Node ni una base d
 - Tema claro y oscuro basado en la paleta Gruvbox.
 - Ayuda integrada, disponible desde el botón con el signo de pregunta en la barra superior.
 
-## Capturas
+## Capturas de pantalla
 
-![screenshot]()
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhywCtlfJAlf7ZOXruwioNgaU6auj-4-dMV6nurFSluKBwD91-rJYXtagbAT5eIQv3nk8njVaWze_0WwFh9pJUybZQQ1dIV44HO8udQWofpn2FwxVlDCvtcNpnhxC8VUt5cxH72ETUYbPHG1YZXeIfoYst58_z0L9romwgZOIOo0DyaOJ3vYQHcq5dMs_k/s1920/1.png)
+
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvoiRNc8mJnVa4F9vmlOzvvEKFO4nRn1mnB58x_SIaHki3f_Z3ZrFh-9kahwsfC8xuMLWwUM2FfDix65E88eNR5PeBn3OIpu0q4VACJBTXiCGu2c4WP5gjickAgNYJUSZnqRQhFFzEarAZZBQ4UJqf923ezB0P4C_aMOcrN-t8F_NZLJyfwlhE5OougXU/s1920/2.png)
+
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifd9cqdyquhLDXhIbk4D0qJe5kC96pmScjQ05Gvy5BmNJJQaXUb-GCcaBI5mdbGHcc1YMm3IoGctGX2KGTe5YPdlFs7WKR6EJKNjpiFEz1pI09Jt6ChiMb8Zzv6ITGzvsHuK0HCUhVSfyAqL7hS4sxxVvsI-KPHVvULA4etPnalvHB3v9YNHaYxzuveKA/s1920/3.png)
+
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidrR7eKYKoekpnaD1z07k05f8_xMlVxApH6g9Gj1wwNjjXh0KPD3IyD1Od2rHfj9RVxLET3xpUungxZzAnpIKnYe5-oJDJKrnF0jlOgSoXpn3gvSBt066Bf9ObYK4fyt9pUaDEULJiaHeyHuHdLrL0ROYPIl1bx6HUlMccRVRPtruDnt2ogB46NYacqZM/s1298/4.png)
+
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz_i_MZTYAV4oTIdlBae9j736Ecii5yn_cGMWmII-rCnvs6iHyt7dccLWRFo5JeUBtAR418M3P4TO0tHlfYSYdqRgNH4agwtJNCZPzkOzCuQ4Bay6-zwO4g7yYP5T8ww1yZW73GIBllGtxNtGteJKMYky_DCbU5T2M8nWd74ZkHQ7_Vj5DZKR6mJD6weA/s2710/5.png)
+
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy42sAsDD06miZU-GIgQjvK_Unn7-gms3sHzihhpS8t2B0hH3kvqMC-vU61Rv7f7KVXyHb7MkFSPJo0MGzNvS1Ac4sz5oSxIgastkpMp9L0j0MoifgFEEzXoxCY63jlYC5jLZXU16LSpqRcxqLi8QcH91YLyIoNHxYU91c-azK-bvdIATy1KgcOlWL5lA/s1920/6.png)
+
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTA1tvZswe_NryYtOopSj_KTGaAbE_1Tdfj1rsk_c6rDVKHKfmupIHhtiJTxcgIoL2DWDTAYo2ywijjCyB5ONmTjNMyamBOO6O1QNz2-VVtg-U7YfErklbyUifHslEW7Vuq-pBodkWUPNNdt1EChiBAOQPRnGxTKUjsSEtYyOg4-NeLG_DLKKrsrVQuf8/s1920/7.png)
+
+![screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlkvHvWyfYTlymPQ-7Pbtbs3F5FnnHmxc22cNUrYfGNxP2UzWxUPCWUkl-BQplrkKzqhl1VwC5l9VZaoRH4SNx9B39WYi5nJj0VkENTSf0hWAiVb9YZjeMp1pTqLjYbsWHCVsUoqsOCMbVyUVn8zz2AcIgS_IdtZpPnNHgFHBf7eeRFTcCeRoE0_LCKRM/s1920/8.png)
 
 ## Requisitos
 
